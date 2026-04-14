@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections | Château Furniture</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        body: ['"Lora"', 'serif'],
+                    },
+                    colors: {
+                        'classic-dark': '#2C2520',
+                        'classic-gold': '#C5A059',
+                        'classic-cream': '#F8F5F0',
+                        'classic-wood': '#5C4033'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Lora', serif; }
+        h1, h2, h3, h4, h5, h6, .font-serif { font-family: 'Playfair Display', serif; }
+    </style>
+</head>
+<body class="bg-classic-cream text-classic-dark antialiased pt-20">
+    <!-- Header -->
+    <header class="fixed w-full top-0 z-50 bg-classic-dark text-classic-cream shadow-md">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2">
+                <span class="text-2xl font-serif font-bold text-classic-gold italic">Château</span>
+            </a>
+            <nav class="hidden md:flex gap-8 items-center text-sm tracking-widest uppercase">
+                <a href="index.html" class="hover:text-classic-gold transition">Home</a>
+                <a href="products.html" class="text-classic-gold transition border-b border-classic-gold">Collections</a>
+                <a href="about.html" class="hover:text-classic-gold transition">Heritage</a>
+                <a href="contact.html" class="hover:text-classic-gold transition">Contact</a>
+            </nav>
+            <div class="hidden md:block">
+                <a href="contact.html" class="px-6 py-2 border border-classic-gold text-classic-gold hover:bg-classic-gold hover:text-classic-dark transition duration-300 font-serif">
+                    상담 예약
+                </a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-classic-gold focus:outline-none" id="mobile-menu-btn">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+        <!-- Mobile Nav -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-classic-wood">
+            <div class="px-6 py-4 flex flex-col gap-4 text-sm tracking-widest uppercase text-center text-classic-cream">
+                <a href="index.html" class="block hover:text-classic-gold">Home</a>
+                <a href="products.html" class="block text-classic-gold">Collections</a>
+                <a href="about.html" class="block hover:text-classic-gold">Heritage</a>
+                <a href="contact.html" class="block hover:text-classic-gold">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="py-24">
+        <div class="max-w-7xl mx-auto px-6">
+            <h1 class="text-5xl font-serif mb-12 text-center text-classic-dark">마스터피스 컬렉션</h1>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+                <!-- Product 1 -->
+                <div class="group bg-white p-4 shadow-sm border border-gray-100">
+                    <div class="overflow-hidden mb-4 relative aspect-[4/5]">
+                        <img src="assets/images/feature_classic_design_1776120961529.png" alt="Royal Armchair" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="text-center">
+                        <h3 class="font-serif text-xl mb-2">루이 15세 스타일 암체어</h3>
+                        <p class="text-classic-gold font-serif mb-4">₩ 4,500,000</p>
+                        <a href="#" class="text-sm uppercase tracking-widest text-classic-wood hover:text-classic-dark border-b border-classic-wood">자세히 보기</a>
+                    </div>
+                </div>
+                
+                <!-- Placeholders for layout demonstration -->
+                <div class="group bg-white p-4 shadow-sm border border-gray-100 flex flex-col items-center justify-center aspect-[4/5]">
+                    <p class="text-gray-400 italic">추가 상품 준비 중...</p>
+                </div>
+                <div class="group bg-white p-4 shadow-sm border border-gray-100 flex flex-col items-center justify-center aspect-[4/5]">
+                    <p class="text-gray-400 italic">추가 상품 준비 중...</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-classic-dark py-16 text-gray-400 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p>&copy; 2026 Château Furniture. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

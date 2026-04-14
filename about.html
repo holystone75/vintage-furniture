@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heritage | Château Furniture</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        body: ['"Lora"', 'serif'],
+                    },
+                    colors: {
+                        'classic-dark': '#2C2520',
+                        'classic-gold': '#C5A059',
+                        'classic-cream': '#F8F5F0',
+                        'classic-wood': '#5C4033'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Lora', serif; }
+        h1, h2, h3, h4, h5, h6, .font-serif { font-family: 'Playfair Display', serif; }
+    </style>
+</head>
+<body class="bg-classic-cream text-classic-dark antialiased pt-20 flex flex-col min-h-screen">
+    <!-- Header -->
+    <header class="fixed w-full top-0 z-50 bg-classic-dark text-classic-cream shadow-md">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2">
+                <span class="text-2xl font-serif font-bold text-classic-gold italic">Château</span>
+            </a>
+            <nav class="hidden md:flex gap-8 items-center text-sm tracking-widest uppercase">
+                <a href="index.html" class="hover:text-classic-gold transition">Home</a>
+                <a href="products.html" class="hover:text-classic-gold transition">Collections</a>
+                <a href="about.html" class="text-classic-gold transition border-b border-classic-gold">Heritage</a>
+                <a href="contact.html" class="hover:text-classic-gold transition">Contact</a>
+            </nav>
+            <div class="hidden md:block">
+                <a href="contact.html" class="px-6 py-2 border border-classic-gold text-classic-gold hover:bg-classic-gold hover:text-classic-dark transition duration-300 font-serif">
+                    상담 예약
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-1 py-32 flex items-center justify-center text-center px-6">
+        <div>
+            <h1 class="text-5xl font-serif mb-6 text-classic-dark">Our Heritage</h1>
+            <p class="text-xl text-gray-500 italic">1892년부터 이어져 온 장인 정신의 역사</p>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-classic-dark py-12 text-gray-400 mt-auto">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p>&copy; 2026 Château Furniture. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
